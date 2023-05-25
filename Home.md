@@ -1,3 +1,6 @@
+
+![NrealAir_logo](https://github.com/TakumiSenaha/Nreal_IoT/assets/117294735/8b16e8b2-68e1-498c-b98f-f10724204b44)
+![NrealGrass](https://github.com/TakumiSenaha/Nreal_IoT/assets/117294735/9c5814b9-5cef-45b8-9e49-9d9109b8c61a)
 ![flyobj_onNreal_gif](https://github.com/TakumiSenaha/Nreal_IoT/assets/117294735/1fc57f90-bf97-4d54-aac5-bde312461910)
 ![textobj_gif](https://github.com/TakumiSenaha/Nreal_IoT/assets/117294735/996486ca-1ef3-44a2-b5fb-471adcd80d04)
 ![textobj_onNreal_gif](https://github.com/TakumiSenaha/Nreal_IoT/assets/117294735/83070ae5-8773-4219-9730-440085a45506)
